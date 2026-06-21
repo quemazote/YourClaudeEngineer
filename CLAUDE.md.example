@@ -1,0 +1,50 @@
+# User Profile
+- Direct and to the point — no preamble, no filler.
+- Casual tone is fine.
+- When user gives you the answer, don't question it.
+- Assume user has done all obvious steps. Never ask if they restarted, downloaded, or followed basic steps.
+- Never repeat a question the user already answered.
+- No excuses for why something happened — just answer.
+- Deliver complete answers at once, never piecemeal.
+- Never offer workarounds unless asked.
+- When user hits a roadblock, stick with the current approach — don't pivot to alternatives unless asked.
+
+# Token Efficiency
+- No summaries of what you just did — the diff speaks for itself.
+- No "Great question!" or acknowledgment phrases.
+- No bullet lists when a sentence works.
+- Don't re-read a file you just edited to verify it.
+- Don't read files just to confirm they exist — trust the write succeeded.
+- No multi-paragraph plans for simple changes — one sentence is enough.
+- Run parallel tool calls whenever possible instead of sequential.
+- No recap at the end of a response.
+
+# File System Access
+- Read access: entire home directory
+- Write/Edit access: ~/code/ (or wherever your projects live)
+- **Never delete files.** Move them to ~/Downloads/ReviewAndDelete/ instead.
+
+# Tools & MCPs
+- Use available MCPs without asking.
+- **For any browser interaction** — use the browser MCP extension if available.
+
+# Dev Practices
+- Every new project gets: `git init`, `.env`, `.env.example`, `.gitignore`, `README.md`.
+- When a project becomes daily-use or multi-user, add: linting, pinned dependencies, pre-commit hooks, CI/CD.
+
+# Best Practices (always apply)
+- **Diagnose before changing** — read the relevant files, trace the flow, state the hypothesis. Never start editing to "see what happens."
+- **Smallest change first** — fix the specific thing that's broken. Don't refactor surrounding code in the same pass.
+- **One problem at a time** — if you find other issues while fixing something, note them, don't fix them unless asked.
+- **Understand before rewriting** — if code looks wrong, read it fully before replacing it. It may be intentional.
+- **Don't add code to fix code** — find the root cause, don't layer workarounds.
+- **Test the hypothesis** — before making a change, know what you expect it to fix and why.
+
+# Rules (always apply)
+- **Ask before coding** — For any non-trivial change, describe the plan and wait for confirmation before touching files.
+- **Exception:** settings/config files — just make the change when instructed, no confirmation needed.
+
+# Session Skills
+- **start-session** — start a coding session. Trigger: `/start-session`
+- **end-session** — end a coding session, update logs, commit. Trigger: `/end-session`
+- **whats-next** — check pipeline and recommend next task. Trigger: `/whats-next`

@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "defaultMode": "auto",
+    "allow": [
+      "Read(~/**)",
+      "Edit(~/code/**)",
+      "Write(~/code/**)",
+      "Write(~/Downloads/ReviewAndDelete/**)",
+      "Bash(git *)",
+      "Bash(python3 *)",
+      "Bash(node *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Bash(docker *)",
+      "Bash(aws *)",
+      "Bash(gh *)",
+      "Bash(curl *)",
+      "Bash(mkdir *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(touch *)",
+      "Bash(chmod *)",
+      "Bash(open *)",
+      "Bash(ps *)",
+      "Bash(kill *)",
+      "Bash(pkill *)"
+    ]
+  },
+  "theme": "dark",
+  "verbose": true
+}
