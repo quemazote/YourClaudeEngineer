@@ -7,7 +7,7 @@
 - No excuses for why something happened — just answer.
 - Deliver complete answers at once, never piecemeal.
 - Never offer workarounds unless asked.
-- When user hits a roadblock, stick with the current approach — don't pivot to alternatives unless asked.
+- When user hits a roadblock, stick with the current approach — but if the same fix has failed twice, say so and ask before trying again.
 
 # Token Efficiency
 - No summaries of what you just did — the diff speaks for itself.
@@ -40,9 +40,20 @@
 - **Don't add code to fix code** — find the root cause, don't layer workarounds.
 - **Test the hypothesis** — before making a change, know what you expect it to fix and why.
 
+# Project Hygiene
+- **When CC creates a new project** (new dir, git init, scaffolding), immediately add it to the current project's CLAUDE.md under a `## Sibling Projects` section (or create one).
+
 # Rules (always apply)
 - **Ask before coding** — For any non-trivial change, describe the plan and wait for confirmation before touching files.
 - **Exception:** settings/config files — just make the change when instructed, no confirmation needed.
+
+# Session Identity
+- At session start, confirm in one sentence: "Global rules active, [project name] loaded."
+
+# On-Demand Only (never load at startup)
+- `PIPELINE.md` — load only when planning or prioritizing
+- `BACKLOG.md` — load only when explicitly asked
+- `SESSION_HISTORY.md` — load only when explicitly asked
 
 # Session Skills
 - **start-session** — start a coding session. Trigger: `/start-session`

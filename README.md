@@ -12,6 +12,11 @@ Out of the box, Claude Code:
 
 This setup fixes all of that.
 
+# create-project
+- **create-project** (`~/.claude/skills/create-project/SKILL.md`) - scaffold a new CCProject with git, CLAUDE.md, session files, rules, and env setup. Trigger: `/create-project`
+When the user types `/create-project`, invoke the Skill tool with `skill: "create-project"` before doing anything else.
+
+
 ---
 
 ## Architecture
